@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8080/api/comments/create
+description: ""
+url: http://localhost:8080/api/comments/create
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"postId\": 1,\r
+
+    \  \"comment\": \"This is a nice post\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_09ff}}"
+order: 10000
